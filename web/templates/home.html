@@ -1,0 +1,94 @@
+{{ define "content" }}
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero-layout">
+    <div class="hero-image">
+      <img src="/static/images/profile.png" alt="Foto de Eduarda Barbosa">
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow">Ol&aacute;, eu sou</p>
+      <h1 id="hero-title">Eduarda Barbosa</h1>
+      <p class="hero-subtitle">Analista de Seguran&ccedil;a da Informa&ccedil;&atilde;o</p>
+      <p class="hero-text">Atuo com seguran&ccedil;a, cloud, automa&ccedil;&otilde;es, dados e infraestrutura.</p>
+      <div class="hero-actions" aria-label="A&ccedil;&otilde;es principais">
+        <a class="button button-primary" href="#projects">Ver projetos</a>
+        <a class="button button-secondary" href="#contact">Entrar em contato</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section" aria-labelledby="about-title">
+  <div class="container content-section">
+    <h2 id="about-title">Sobre mim</h2>
+    <p>
+      Sou uma profissional de tecnologia com foco em Seguran&ccedil;a da Informa&ccedil;&atilde;o,
+      infraestrutura cloud, automa&ccedil;&otilde;es e an&aacute;lise de dados. Gosto de criar
+      solu&ccedil;&otilde;es simples, organizadas e eficientes para problemas t&eacute;cnicos do dia a dia.
+    </p>
+  </div>
+</section>
+
+<section id="experience" class="section section-muted" aria-labelledby="experience-title">
+  <div class="container">
+    <h2 id="experience-title">Experi&ecirc;ncia</h2>
+    <div class="card-grid">
+      <article class="card">
+        <h3>Seguran&ccedil;a da Informa&ccedil;&atilde;o</h3>
+      </article>
+      <article class="card">
+        <h3>Cloud e Infraestrutura</h3>
+      </article>
+      <article class="card">
+        <h3>Dados e Dashboards</h3>
+      </article>
+      <article class="card">
+        <h3>Automa&ccedil;&atilde;o</h3>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="section" aria-labelledby="projects-title">
+  <div class="container">
+    <h2 id="projects-title">Projetos</h2>
+    <div class="card-grid">
+      <article class="card project-card">
+        <h3>Dashboard de KPIs de TI</h3>
+        <p>Visualiza&ccedil;&atilde;o simples de indicadores para acompanhamento de opera&ccedil;&atilde;o e desempenho.</p>
+        <div class="card-links">
+          <a href="#" aria-label="GitHub do projeto Dashboard de KPIs de TI">GitHub</a>
+          <a href="#" aria-label="Demo do projeto Dashboard de KPIs de TI">Demo</a>
+        </div>
+      </article>
+      <article class="card project-card">
+        <h3>Monitoramento com Zabbix e Grafana</h3>
+        <p>Base para monitorar ativos, m&eacute;tricas e alertas de infraestrutura.</p>
+        <div class="card-links">
+          <a href="#" aria-label="GitHub do projeto Monitoramento com Zabbix e Grafana">GitHub</a>
+          <a href="#" aria-label="Demo do projeto Monitoramento com Zabbix e Grafana">Demo</a>
+        </div>
+      </article>
+      <article class="card project-card">
+        <h3>Automa&ccedil;&atilde;o em Cloud</h3>
+        <p>Scripts e fluxos para simplificar tarefas recorrentes em ambientes cloud.</p>
+        <div class="card-links">
+          <a href="#" aria-label="GitHub do projeto Automa&ccedil;&atilde;o em Cloud">GitHub</a>
+          <a href="#" aria-label="Demo do projeto Automa&ccedil;&atilde;o em Cloud">Demo</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="section section-muted" aria-labelledby="contact-title">
+  <div class="container content-section">
+    <h2 id="contact-title">Contato</h2>
+    <p>Entre em contato comigo pelos canais abaixo.</p>
+    <div class="contact-links">
+      <a href="#">LinkedIn</a>
+      <a href="#">GitHub</a>
+      <a href="mailto:email@example.com">Email</a>
+    </div>
+  </div>
+</section>
+{{ end }}
